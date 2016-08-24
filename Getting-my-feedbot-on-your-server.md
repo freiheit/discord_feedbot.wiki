@@ -1,5 +1,7 @@
 Naturally, I run my own instance of this bot. It's called "feedbot". Most of the feeds it's set up with are specific to Elite: Dangerous. If you run a Discord for an Elite: Dangerous group, you can talk to me about adding my feedbot to your server.
 
+![feedbot's face](https://media.githubusercontent.com/media/freiheit/discord_rss_bot/master/avatar-angry-small.png)
+
 ## Setup
 These are all steps that should be done by the server owner.
 
