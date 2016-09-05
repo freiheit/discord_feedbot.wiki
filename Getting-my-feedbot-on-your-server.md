@@ -9,9 +9,10 @@ These are all steps that should be done by the server owner.
 2. Click this: https://discordapp.com/oauth2/authorize?&client_id=171456214650191876&scope=bot&permissions=153600
 3. Figure out which room you want it to send messages to. Most opt for a "news" channel.
 4. Give the bot permission to "Send Messages" to the room you want it in. I highly recommend also giving it "Embed Links" permissions. "TTS" and "Everyone" aren't normally used for this kind of setup, and you don't need to give it those.
-5. Go into your Discord client settings, under "Appearance", and turn on "Developer Mode".
-6. Right click your "news" room, select "Copy ID".
-7. PM me (freiheit#8901) with a the "news" room ID number, and a list of what feeds you're interested in.
+5. If I'm not on your server with permissions to your "news" room:
+    1. Go into your Discord client settings, under "Appearance", and turn on "Developer Mode".
+    2. Right click your "news" room, select "Copy ID".
+    3. PM me (freiheit#8901) with a the "news" room ID number, and a list of what feeds you're interested in.
 8. Give me a little time.
 
 ## Feeds available
