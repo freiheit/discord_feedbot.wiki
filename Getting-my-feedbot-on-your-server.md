@@ -5,7 +5,7 @@ Naturally, I run my own instance of this bot. It's called "feedbot". Most of the
 ## Setup
 These are all steps that should be done by the server owner.
 
-1. Join the "Elite: Dangerous" discord, so you can contact me on Discord: http://discord.gg/elite
+1. Join the "Elite: Dangerous" discord, so you can contact me on Discord: http://discord.gg/elite (If we are already in a common discord server, you can skip this step.)
 2. Click this: https://discordapp.com/oauth2/authorize?&client_id=171456214650191876&scope=bot&permissions=153600
 3. Figure out which room you want it to send messages to. Most opt for a "news" channel.
 4. Give the bot permission to "Send Messages" to the room you want it in. I highly recommend also giving it "Embed Links" permissions. "TTS" and "Everyone" aren't normally used for this kind of setup, and you don't need to give it those.
