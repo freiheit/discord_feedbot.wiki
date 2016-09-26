@@ -25,5 +25,12 @@ These are all steps that should be done by the server owner.
 * Hutton Orbital Podcast (posts link to mp3 weekly) -- http://feeds.feedburner.com/HuttonOrbital
 * Lave Radio podcast -- http://laveradio.com/feed/laveradio.xml
 * Fangs Comic -- http://fangs.ink/feed.xml
+* coriolis.io code releases -- https://github.com/cmmcleod/coriolis/releases.atom
+* EDMarketConnector releases -- https://github.com/Marginal/EDMarketConnector/releases.atom
+* EDMarketConnector commits -- https://github.com/Marginal/EDMarketConnector/commits/master.atom
+* EDDN Commits -- https://github.com/jamesremuscat/EDDN/commits/master.atom
+* edassets.org commits -- https://github.com/SpyTec/EDAssets/commits.atom
+* EDSM Commits -- http://git.edsm.net:9090/EDSM/FrontEnd/commits/master.atom
+* ED devtracker --  https://miggy.org/games/elite-dangerous/devtracker/
 
-Feeds beyond that set are only available to friends and allies of myself, Dark Echo or GalCop. Or for groups that provide a service to everybody (such as Fuel Rats).
+Feeds beyond that set are only available to friends and allies of myself, Dark Echo or GalCop. Or for groups that provide a service to everybody (such as Fuel Rats, elite developers, etc).
