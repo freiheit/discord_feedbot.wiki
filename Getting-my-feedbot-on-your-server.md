@@ -33,6 +33,7 @@ These are all steps that should be done by the server owner.
    * Hutton Orbital Podcast (posts link to mp3 weekly) -- http://feeds.feedburner.com/HuttonOrbital
    * Lave Radio podcast -- http://laveradio.com/feed/laveradio.xml
    * Fangs Comic -- http://fangs.ink/feed.xml
+   * Elite: Dangerous Role Playing Game -- https://www.edrpg.co.uk/blog
    * Nice E:D blog -- http://www.elite-dangerous-blog.co.uk
 * Tracking what's going on with code for various projects:
    * coriolis.io code releases -- https://github.com/cmmcleod/coriolis/releases.atom
