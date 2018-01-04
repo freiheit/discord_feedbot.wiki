@@ -3,15 +3,17 @@ Naturally, I run my own instance of this bot. It's called "feedbot". Most of the
 ## Setup
 These are all steps that should be done by the server owner.
 
-1. Join the "Elite: Dangerous" discord, so you can contact me on Discord: http://discord.gg/elite (If we are already in a common discord server, you can skip this step.)
-2. Click this: https://discordapp.com/oauth2/authorize?&client_id=171456214650191876&scope=bot&permissions=153600
-3. Figure out which room you want it to send messages to. Most opt for a "news" channel.
-4. Give the bot permission to "Send Messages" to the room you want it in. I highly recommend also giving it "Embed Links" permissions. "TTS" and "Everyone" aren't normally used for this kind of setup, and you don't need to give it those.
-5. If I'm not on your server with permissions to your "news" room:
+1. Click this: https://discordapp.com/oauth2/authorize?&client_id=171456214650191876&scope=bot&permissions=153600
+2. Figure out which room you want it to send messages to. Most opt for a "news" channel. Please just one or two rooms.
+3. Give the bot permission to "Send Messages" to the room you want it in. I highly recommend also giving it "Embed Links" permissions. "TTS" and "Everyone" aren't normally used for this kind of setup, and you don't need to give it those.
+4. If I'm not on your server with permissions to your "news" room:
     1. Go into your Discord client settings, under "Appearance", and turn on "Developer Mode".
     2. Right click your "news" room, select "Copy ID".
-    3. PM me (freiheit#8901) with a the "news" room ID number, and a list of what feeds you're interested in.
-8. Give me a little time.
+5. Submit an Issue ticket in this project with:
+    1. The name of your discord server
+    2. Contact info to reach you
+    3. The id number for your room
+6. Give me a week or so.
 
 ## Feeds available
 * Discord status updates (find out when Discord is having problems) -- https://discord.statuspage.io/
@@ -25,7 +27,7 @@ These are all steps that should be done by the server owner.
    * Elite Dangerous patch note -- https://forums.frontier.co.uk/external.php?type=RSS2&forumids=74
    * Elite Dangerous dev updates -- https://forums.frontier.co.uk/external.php?type=RSS2&forumids=167
    * Elite Dangerous News and Updates (catches a few things missed in prior 3, but rarely ever causes a double post because ids are same in both feeds) --  https://forums.frontier.co.uk/external.php?type=RSS2&forumids=39
-   * ED devtracker --  https://miggy.org/games/elite-dangerous/devtracker/
+   * ED devtracker --  https://miggy.org/games/elite-dangerous/devtracker/ (I highly recommend this go into its own room)
 * Reddit stuff:
    * /r/EliteCG -- https://www.reddit.com/r/EliteCG/new/
    * /r/EliteOne -- https://www.reddit.com/r/EliteOne/new/.rss
@@ -43,4 +45,6 @@ These are all steps that should be done by the server owner.
    * edassets.org commits -- https://github.com/SpyTec/EDAssets/commits.atom
    * EDSM Commits -- http://git.edsm.net:9090/EDSM/FrontEnd/commits/master.atom
 
-Feeds beyond that set are only available to friends and allies of myself, Dark Echo or GalCop. Or for groups that provide a service to everybody (such as Fuel Rats, elite developers, etc).
+Feeds beyond that set are only available to friends and allies of myself, Dark Echo or GalCop. Or for groups that provide a service to everybody (such as Fuel Rats, elite developers, etc). If there's a feed you find that is likely of interest to many people, I may be willing to set that up.
+
+I may also make some Pokemon Go feeds available. I'll need help identifying the best feeds for that.
