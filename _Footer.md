@@ -1,0 +1,1 @@
+[![Beerpay](https://beerpay.io/freiheit/discord_feedbot/badge.svg)](https://beerpay.io/freiheit/discord_feedbot)
