@@ -13,6 +13,7 @@ These are all steps that should be done by the server owner.
     1. The name of your discord server
     2. Contact info to reach you
     3. The id number for your room
+    4. The feeds you want
 6. Give me a week or so.
 
 ## Feeds available
